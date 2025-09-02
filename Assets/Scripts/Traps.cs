@@ -1,9 +1,9 @@
 using UnityEngine;
 
-public class TrapDeath : MonoBehaviour
+public class Traps : MonoBehaviour
 {
     [SerializeField] private GameObject Object;
-    public SceneManage sceneManage;
+    public LevelManager sceneManage;
     
     void OnCollisionEnter2D(Collision2D other)
     {

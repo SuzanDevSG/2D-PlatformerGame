@@ -41,7 +41,7 @@ public class PlayerMovement : MonoBehaviour
         
         if(transform.position.y < -3f)
         {
-            FindObjectOfType<SceneManage>().Restart();
+            FindObjectOfType<LevelManager>().Restart();
         }
         // Debug.Log(Axis.x);
         // Debug.Log(Axis.y);

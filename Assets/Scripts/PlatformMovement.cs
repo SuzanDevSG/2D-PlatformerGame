@@ -1,9 +1,6 @@
-using System.Collections;
-using System.Collections.Generic;
-using System.Drawing;
 using UnityEngine;
 
-public class MoveObject : MonoBehaviour
+public class PlatformMovement : MonoBehaviour
 {
     [SerializeField] private Transform[] Points;
     private int currentPoint = 0;
